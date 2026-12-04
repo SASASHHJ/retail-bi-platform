@@ -1,0 +1,31 @@
+supplier_id,supplier_name,country,contact_name,email,phone,supplier_type,status
+SUP001,"Rodriguez, Figueroa and Sanchez",South Korea,Brian Yang,garzaanthony@robinson.org,2834863794,Importer,Active
+SUP002,"Henderson, Ramirez and Lewis",Thailand,Ashley James,melanie94@blair.com,(518)349-5931x0341,Manufacturer,Active
+SUP003,Ramirez-Reid,Japan,Jacob Clark,jacqueline19@jackson.biz,783-550-3056x413,Importer,Active
+SUP004,"Porter, Wilkerson and Day",Vietnam,Charles Mcgee,julie69@cox-osborn.com,671.201.2269x16697,Manufacturer,Inactive
+SUP005,"Le, Maldonado and Herrera",Indonesia,Martin Rodriguez,amoore@liu.com,914.289.3252x88095,Manufacturer,Active
+SUP006,Hickman LLC,Japan,David Bradley,millertodd@spence.com,(578)624-8963,Manufacturer,Active
+SUP007,Carney-Santos,China,Joseph Martinez,calebsmith@hall.com,510.451.8347,Manufacturer,Active
+SUP008,"Walls, Duncan and Kennedy",Japan,Rhonda Lee,hopkinsmichael@owens-daniel.com,4658133387,Manufacturer,Active
+SUP009,Ramirez and Sons,China,Angela Morton,williamsyvette@novak.com,(977)436-0260x64746,Distributor,Active
+SUP010,Phillips Inc,China,Kimberly Adkins,williamsthomas@moore.com,291-336-1939,Distributor,Active
+SUP011,Sandoval-Cunningham,Thailand,Dean Santiago,john62@brewer.com,6794911838,Manufacturer,Active
+SUP012,Ibarra-Suarez,Australia,Christopher Bass,cheryl80@montoya.com,911-682-4493x534,Importer,Active
+SUP013,Davis Group,Japan,Amanda Cook,danagreen@ramos.com,428-205-9826,Manufacturer,Active
+SUP014,Diaz-Fitzpatrick,China,Amanda Howard,elizabethgomez@henson.com,622.460.2563,Manufacturer,Active
+SUP015,"Rodriguez, Brennan and Garrison",Japan,Robert Stevens,lori33@keller.com,614-258-6850x142,Importer,Active
+SUP016,Carlson LLC,Vietnam,Emily Obrien,cruzbarbara@williams-graham.net,+1-635-661-5951,Manufacturer,Active
+SUP017,"Ortiz, Powell and Phillips",China,Jason Bentley,christinaturner@bass.org,+1-757-377-3872x148,Manufacturer,Inactive
+SUP018,Chambers and Sons,Malaysia,Brittany Williams,xcarr@gibson.org,567.463.2016,Importer,Active
+SUP019,"Holmes, Williams and Wright",Thailand,Joyce Solis,stephanie79@mcclain.info,(677)943-4873,Importer,Active
+SUP020,Reeves and Sons,Japan,Francisco Fernandez,edwardreyes@mccarthy.biz,(258)776-0366x90967,Manufacturer,Active
+SUP021,Molina-Castaneda,South Korea,Jennifer Adkins,tracynelson@johnson-rogers.biz,001-427-929-8069x9016,Manufacturer,Active
+SUP022,Williams Group,South Korea,Jesse Rogers,aramirez@conley-ruiz.net,4535100330,Manufacturer,Active
+SUP023,Wells Inc,Japan,Claudia Lyons,gary91@oconnell.org,3496663193,Distributor,Active
+SUP024,"Burke, Martinez and Riggs",Australia,Hannah Patterson,casey50@short-garcia.com,+1-672-762-8498x7769,Distributor,Active
+SUP025,Rivas Inc,Japan,Jerry Christensen,frogers@white-lewis.com,949-948-0831x36783,Distributor,Active
+SUP026,Mcguire-Davis,Vietnam,Michael Torres,thomas85@barajas-pierce.com,001-574-544-3135x182,Distributor,Active
+SUP027,"Washington, Hardy and Bray",South Korea,Diane Garcia,kennethward@smith-ferguson.com,6089427109,Manufacturer,Active
+SUP028,Alexander-Lopez,Thailand,Todd Woods,moralescharles@parks.com,831-986-9993,Manufacturer,Active
+SUP029,Evans-Chapman,Japan,Keith Brown,mezajared@baker.com,928.612.0679,Manufacturer,Active
+SUP030,Hall Ltd,Thailand,Scott Jones,sandrafrench@lawrence.com,+1-632-942-1024,Importer,Active

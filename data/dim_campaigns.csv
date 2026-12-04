@@ -1,0 +1,21 @@
+campaign_id,campaign_name,channel,objective,budget,start_date,end_date,status
+CAMP001,New Year Sale,Referral,Brand Awareness,39204.86,2023-04-13,2023-05-26,Completed
+CAMP002,Spring Promotion,Referral,Brand Awareness,23503.2,2023-05-02,2023-06-04,Completed
+CAMP003,Summer Deals,TikTok,Sales,36377.94,2023-05-11,2023-06-16,Running
+CAMP004,Back to School,Email,Customer Retention,30971.0,2024-01-21,2024-02-25,Completed
+CAMP005,Black Friday,Instagram,Brand Awareness,7835.2,2024-07-14,2024-08-24,Completed
+CAMP006,Cyber Monday,Referral,Customer Retention,30028.31,2023-07-09,2023-09-05,Completed
+CAMP007,Holiday Specials,Email,Brand Awareness,1649.98,2024-10-08,2024-11-12,Running
+CAMP008,Weekend Flash Sale,Facebook,Lead Generation,12313.8,2023-01-14,2023-02-06,Completed
+CAMP009,Loyalty Rewards,TikTok,Customer Retention,2685.04,2024-03-30,2024-05-27,Running
+CAMP010,Free Shipping,Google Ads,Sales,21832.64,2024-07-15,2024-09-07,Completed
+CAMP011,Email Reactivation,Facebook,Customer Retention,47035.45,2024-04-21,2024-05-23,Running
+CAMP012,VIP Exclusive,Referral,Customer Retention,28951.75,2023-09-27,2023-11-11,Completed
+CAMP013,Family Bundle,TikTok,Sales,27444.91,2023-10-23,2023-11-27,Completed
+CAMP014,Mobile App Launch,Email,Lead Generation,40307.65,2023-08-05,2023-10-03,Completed
+CAMP015,Social Giveaway,Email,Customer Retention,15380.92,2024-06-04,2024-07-12,Completed
+CAMP016,Ramadan Offers,Instagram,Brand Awareness,38792.25,2024-05-13,2024-06-13,Completed
+CAMP017,Easter Promotion,Google Ads,Brand Awareness,42651.89,2023-08-19,2023-10-13,Completed
+CAMP018,Autumn Savings,SMS,Customer Retention,33630.2,2023-02-02,2023-03-11,Completed
+CAMP019,Student Discount,Instagram,Lead Generation,48613.89,2024-06-30,2024-07-15,Completed
+CAMP020,Anniversary Sale,Referral,Brand Awareness,13547.35,2023-01-05,2023-02-14,Completed

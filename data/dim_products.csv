@@ -1,0 +1,88 @@
+product_id,product_name,brand,category_id,supplier_id,unit_cost,unit_price,reorder_level,popularity_weight,status
+P00001,Rice 500g,Premium Select,CAT001,SUP028,5.12,7.12,91,364,Active
+P00002,Rice 1kg,Happy Home,CAT001,SUP027,9.64,11.95,33,296,Active
+P00003,Rice 5kg,Golden Harvest,CAT001,SUP002,3.03,4.22,110,252,Active
+P00004,Pasta 500g,Golden Harvest,CAT001,SUP027,8.82,11.98,119,24,Active
+P00005,Pasta 1kg,EcoLife,CAT001,SUP029,1.28,1.56,91,82,Active
+P00006,Spaghetti 500g,Pure Foods,CAT001,SUP021,1.01,1.28,30,22,Active
+P00007,Tomato Paste 135g,Golden Harvest,CAT001,SUP013,3.64,4.47,48,252,Active
+P00008,Tomato Paste 400g,EcoLife,CAT001,SUP028,4.84,5.9,62,208,Active
+P00009,Tomato Paste 800g,Happy Home,CAT001,SUP028,8.06,9.81,115,364,Active
+P00010,Olive Oil 500mL,Daily Farm,CAT001,SUP009,3.92,4.9,89,228,Active
+P00011,Olive Oil 1L,Pure Foods,CAT001,SUP027,10.38,13.07,42,204,Active
+P00012,Olive Oil 2L,Premium Select,CAT001,SUP009,1.9,2.28,35,220,Active
+P00013,Sunflower Oil 1L,Nature Plus,CAT001,SUP015,1.57,2.05,55,66,Active
+P00014,Sunflower Oil 2L,Premium Select,CAT001,SUP026,4.92,6.65,30,76,Active
+P00015,Sugar 1kg,EcoLife,CAT001,SUP007,6.93,9.26,103,35,Active
+P00016,Sugar 2kg,Happy Home,CAT001,SUP030,1.26,1.72,46,26,Active
+P00017,Salt 500g,Nature Plus,CAT001,SUP013,6.88,8.94,68,32,Active
+P00018,Salt 1kg,Pure Foods,CAT001,SUP022,11.96,14.49,115,54,Active
+P00019,Flour 1kg,Happy Home,CAT001,SUP016,9.94,13.81,74,64,Active
+P00020,Flour 5kg,EcoLife,CAT001,SUP008,11.67,14.1,65,40,Active
+P00021,Couscous 500g,Happy Home,CAT001,SUP007,6.1,7.75,62,69,Active
+P00022,Couscous 1kg,Nature Plus,CAT001,SUP010,9.55,12.38,107,68,Active
+P00023,Harissa 135g,Premium Select,CAT001,SUP013,3.26,4.08,93,64,Active
+P00024,Harissa 380g,Pure Foods,CAT001,SUP003,1.16,1.47,72,49,Active
+P00025,Mayonnaise 250mL,Pure Foods,CAT001,SUP023,3.64,4.42,76,42,Active
+P00026,Mayonnaise 500mL,EcoLife,CAT001,SUP027,7.91,9.62,67,82,Active
+P00027,Ketchup 500mL,Golden Harvest,CAT001,SUP026,6.86,8.56,55,47,Active
+P00028,Ketchup 1L,Premium Select,CAT001,SUP027,7.68,9.59,80,78,Active
+P00029,Canned Tuna 160g,EcoLife,CAT001,SUP024,10.03,13.48,73,94,Active
+P00030,Canned Beans 400g,Pure Foods,CAT001,SUP019,3.22,4.3,43,84,Active
+P00031,Mineral Water 500mL,Premium Select,CAT002,SUP017,6.6,8.74,80,224,Active
+P00032,Mineral Water 1.5L,EcoLife,CAT002,SUP024,4.02,5.02,105,280,Active
+P00033,Sparkling Water 500mL,Happy Home,CAT002,SUP007,6.4,7.69,66,55,Active
+P00034,Sparkling Water 1L,Golden Harvest,CAT002,SUP013,5.95,7.28,64,50,Active
+P00035,Orange Juice 1L,Daily Farm,CAT002,SUP016,3.79,4.85,92,94,Active
+P00036,Apple Juice 1L,EcoLife,CAT002,SUP010,7.98,10.18,32,20,Active
+P00037,Coffee 250g,Happy Home,CAT002,SUP010,3.61,4.48,77,212,Active
+P00038,Coffee 500g,Pure Foods,CAT002,SUP013,1.61,2.08,115,208,Active
+P00039,Green Tea 20 bags,EcoLife,CAT002,SUP024,6.46,7.86,70,49,Active
+P00040,Black Tea 20 bags,Daily Farm,CAT002,SUP018,2.92,3.75,58,44,Active
+P00041,Energy Drink 250mL,Fresh Choice,CAT002,SUP010,3.73,4.64,72,55,Active
+P00042,Milk 1L,Nature Plus,CAT002,SUP011,5.19,6.59,44,216,Active
+P00043,Potato Chips 100g,Pure Foods,CAT003,SUP005,4.47,6.09,89,45,Active
+P00044,Potato Chips 200g,EcoLife,CAT003,SUP022,3.41,5.36,68,62,Active
+P00045,Cookies 200g,Premium Select,CAT003,SUP011,1.05,1.43,117,81,Active
+P00046,Cookies 400g,Premium Select,CAT003,SUP020,1.62,2.57,116,56,Active
+P00047,Chocolate Bar 100g,Nature Plus,CAT003,SUP022,5.42,8.57,54,80,Active
+P00048,Crackers 250g,Daily Farm,CAT003,SUP004,3.75,5.14,48,98,Active
+P00049,Popcorn 100g,Nature Plus,CAT003,SUP024,5.34,7.54,41,78,Active
+P00050,Peanuts 250g,Nature Plus,CAT003,SUP025,1.03,1.46,51,65,Active
+P00051,Almonds 250g,Golden Harvest,CAT003,SUP013,4.54,6.67,68,41,Active
+P00052,Trail Mix 300g,Happy Home,CAT003,SUP008,3.64,5.67,53,94,Active
+P00053,Frozen Pizza Large,Nature Plus,CAT004,SUP022,7.42,10.56,77,99,Active
+P00054,Frozen Fries 1kg,EcoLife,CAT004,SUP005,8.9,11.24,83,21,Active
+P00055,Ice Cream 500mL,EcoLife,CAT004,SUP024,10.42,14.49,38,93,Active
+P00056,Ice Cream 1L,Fresh Choice,CAT004,SUP027,14.23,17.94,84,51,Active
+P00057,Frozen Vegetables 1kg,Pure Foods,CAT004,SUP026,8.64,12.09,80,72,Active
+P00058,Cheddar Cheese 250g,Pure Foods,CAT005,SUP023,6.63,8.39,89,85,Active
+P00059,Butter 250g,Pure Foods,CAT005,SUP026,5.24,6.75,93,21,Active
+P00060,Yogurt 150g,Pure Foods,CAT005,SUP026,4.87,6.12,80,56,Active
+P00061,Fresh Milk 1L,Golden Harvest,CAT005,SUP004,2.33,2.85,63,72,Active
+P00062,Cream Cheese 200g,Golden Harvest,CAT005,SUP024,7.29,9.82,42,62,Active
+P00063,White Bread Loaf,Happy Home,CAT006,SUP012,4.13,5.72,62,376,Active
+P00064,Whole Wheat Bread Loaf,Daily Farm,CAT006,SUP001,1.95,2.64,116,63,Active
+P00065,Croissant Pack of 4,Premium Select,CAT006,SUP026,4.25,5.98,33,62,Active
+P00066,Baguette Standard,Pure Foods,CAT006,SUP016,4.29,5.91,39,26,Active
+P00067,Dish Soap 500mL,EcoLife,CAT007,SUP006,5.97,9.0,100,61,Active
+P00068,Laundry Detergent 2L,Premium Select,CAT007,SUP027,12.29,18.06,37,97,Active
+P00069,Laundry Detergent 4L,Premium Select,CAT007,SUP027,9.24,13.89,60,87,Active
+P00070,Paper Towels 6 Pack,Daily Farm,CAT007,SUP011,15.83,22.97,43,81,Active
+P00071,Toilet Paper 12 Rolls,Fresh Choice,CAT007,SUP017,5.0,7.34,96,85,Active
+P00072,Trash Bags 30 Bags,Pure Foods,CAT007,SUP022,16.43,24.5,97,92,Active
+P00073,Shampoo 400mL,Happy Home,CAT008,SUP004,4.16,7.43,36,79,Active
+P00074,Toothpaste 100mL,Happy Home,CAT008,SUP009,13.07,19.24,50,23,Active
+P00075,Body Wash 500mL,Premium Select,CAT008,SUP010,14.16,21.21,81,58,Active
+P00076,Soap 100g,Premium Select,CAT008,SUP015,15.75,25.0,37,61,Active
+P00077,Deodorant 150mL,Fresh Choice,CAT008,SUP001,2.67,3.95,110,62,Active
+P00078,Baby Wipes 80 Pack,Fresh Choice,CAT009,SUP026,13.86,19.46,118,44,Active
+P00079,Baby Formula 800g,EcoLife,CAT009,SUP010,9.91,12.93,31,63,Active
+P00080,Diapers Size 2,Golden Harvest,CAT009,SUP018,8.95,12.49,93,46,Active
+P00081,Diapers Size 3,Premium Select,CAT009,SUP019,29.0,37.43,33,29,Active
+P00082,Diapers Size 4,Premium Select,CAT009,SUP001,26.66,38.05,89,45,Active
+P00083,Dog Food 3kg,EcoLife,CAT010,SUP008,16.27,21.6,107,41,Active
+P00084,Dog Food 10kg,Premium Select,CAT010,SUP009,31.15,41.99,68,35,Active
+P00085,Cat Food 2kg,Happy Home,CAT010,SUP011,22.38,28.81,50,76,Active
+P00086,Cat Food 8kg,Daily Farm,CAT010,SUP009,23.63,30.3,41,26,Active
+P00087,Pet Treats 250g,Premium Select,CAT010,SUP008,17.23,21.07,45,69,Active

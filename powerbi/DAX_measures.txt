@@ -1,0 +1,94 @@
+// ============================================================
+// Retail BI - DAX Measures for Power BI
+// Create a blank table "Measures" (Home > Enter Data) and add these.
+// ============================================================
+
+// ---------- Sales ----------
+Gross Revenue = SUMX(fact_sales_items, fact_sales_items[quantity] * fact_sales_items[unit_price])
+
+Net Revenue =
+SUMX(
+    fact_sales_items,
+    fact_sales_items[quantity] * fact_sales_items[unit_price]
+        * (1 - RELATED(fact_sales[discount_percent]) / 100)
+)
+
+Total Cost = SUMX(fact_sales_items, fact_sales_items[quantity] * fact_sales_items[unit_cost])
+
+Gross Profit = [Gross Revenue] - [Total Cost]
+
+Gross Margin % = DIVIDE([Gross Profit], [Gross Revenue])
+
+Orders = DISTINCTCOUNT(fact_sales[sale_id])
+
+Units Sold = SUM(fact_sales_items[quantity])
+
+Avg Order Value = DIVIDE([Net Revenue], [Orders])
+
+Discount Given =
+SUMX(
+    fact_sales_items,
+    fact_sales_items[quantity] * fact_sales_items[unit_price]
+        * RELATED(fact_sales[discount_percent]) / 100
+)
+
+// ---------- Time intelligence (requires a Date table marked as date table) ----------
+Net Revenue LY = CALCULATE([Net Revenue], SAMEPERIODLASTYEAR('Date'[Date]))
+
+Revenue YoY % = DIVIDE([Net Revenue] - [Net Revenue LY], [Net Revenue LY])
+
+Net Revenue YTD = TOTALYTD([Net Revenue], 'Date'[Date])
+
+// ---------- Customers ----------
+Buying Customers = DISTINCTCOUNT(fact_sales[customer_id])
+
+Revenue per Customer = DIVIDE([Net Revenue], [Buying Customers])
+
+Repeat Customers =
+COUNTROWS(
+    FILTER(
+        SUMMARIZE(fact_sales, fact_sales[customer_id], "n", DISTINCTCOUNT(fact_sales[sale_id])),
+        [n] > 1
+    )
+)
+
+Repeat Rate % = DIVIDE([Repeat Customers], [Buying Customers])
+
+// ---------- Returns ----------
+Units Returned = SUM(fact_returns[quantity_returned])
+
+Return Rate % = DIVIDE([Units Returned], [Units Sold])
+
+Returned Value =
+SUMX(fact_returns, fact_returns[quantity_returned] * RELATED(fact_sales_items[unit_price]))
+
+// ---------- Payments ----------
+Payment Success % =
+DIVIDE(
+    CALCULATE(COUNTROWS(fact_payments), fact_payments[payment_status] = "Completed"),
+    COUNTROWS(fact_payments)
+)
+
+Transaction Fees = SUM(fact_payments[transaction_fee])
+
+Revenue At Risk =
+CALCULATE([Net Revenue], fact_payments[payment_status] IN {"Pending", "Failed", "Refunded"})
+
+// ---------- Inventory ----------
+SKUs Below Reorder =
+COUNTROWS(FILTER(fact_inventory, fact_inventory[available_stock] <= fact_inventory[reorder_level]))
+
+Available Stock = SUM(fact_inventory[available_stock])
+
+// ---------- Marketing ----------
+Leads = COUNTROWS(fact_leads)
+
+Conversions = CALCULATE(COUNTROWS(fact_leads), fact_leads[status] = "Converted")
+
+Conversion Rate % = DIVIDE([Conversions], [Leads])
+
+Campaign Budget = SUM(dim_campaigns[budget])
+
+Cost per Lead = DIVIDE([Campaign Budget], [Leads])
+
+Cost per Conversion = DIVIDE([Campaign Budget], [Conversions])

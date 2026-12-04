@@ -1,0 +1,12 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*~
+.idea/
+.vscode/
+# Power BI / Office temp
+~$*
+*.tmp
+# large local artifacts
+*.pbix
+retail_bi_full_dump.sql
