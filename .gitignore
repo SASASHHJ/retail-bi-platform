@@ -8,5 +8,4 @@ Thumbs.db
 ~$*
 *.tmp
 # large local artifacts
-*.pbix
 retail_bi_full_dump.sql
